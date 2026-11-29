@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-11-29T15:28:07.798547+00:00",
+  "since_hours": 24,
+  "sources_ok": 10,
+  "sources_total": 14,
+  "count": 5,
+  "belgium": [],
+  "world": [
+    {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "source": "BleepingComputer",
+      "region": "WORLD",
+      "published": "2026-11-29T15:16:42+00:00",
+      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "raw_summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "is_belgium": false,
+      "matched_keywords": [],
+      "score": 71.80950040361111
+    },
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "source": "BleepingComputer",
+      "region": "WORLD",
+      "published": "2026-11-29T14:20:29+00:00",
+      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "raw_summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "is_belgium": false,
+      "matched_keywords": [],
+      "score": 70.87255595916666
+    },
+    {
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "source": "SecurityWeek",
+      "region": "WORLD",
+      "published": "2026-11-29T08:30:58+00:00",
+      "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
+      "raw_summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
+      "is_belgium": false,
+      "matched_keywords": [],
+      "score": 65.04727818138889
+    },
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer",
+      "region": "WORLD",
+      "published": "2026-11-28T17:45:59+00:00",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "raw_summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "is_belgium": false,
+      "matched_keywords": [],
+      "score": 50.29755595916667
+    },
+    {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "source": "BleepingComputer",
+      "region": "WORLD",
+      "published": "2026-11-28T15:32:49+00:00",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "raw_summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "is_belgium": false,
+      "matched_keywords": [],
+      "score": 48.078111514722224
+    }
+  ],
+  "errors": [
+    "Could not fetch https://www.safeonweb.be/en/rss.xml: 403 Client Error: Forbidden for url: https://www.safeonweb.be/en/rss.xml",
+    "Could not fetch https://cert.be/en/rss/advisories: 403 Client Error: Forbidden for url: https://ccb.belgium.be/cert",
+    "Could not fetch https://www.enisa.europa.eu/media/news-items/news-wires/RSS: 404 Client Error: Not Found for url: https://www.enisa.europa.eu/media/news-items/news-wires/RSS",
+    "Malformed XML for Microsoft Security Response Center (MSRC): not well-formed (invalid token): line 124, column 158"
+  ]
+}
