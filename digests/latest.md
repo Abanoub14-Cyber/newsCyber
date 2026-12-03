@@ -1,415 +1,361 @@
-# 🛡️ Cybersecurity News Digest — Wednesday, 02 December 2026
+# 🛡️ Cybersecurity News Digest — Thursday, 03 December 2026
 
-_Generated 2026-12-02 02:09 UTC · last 24h · 45 stories from 10/14 sources._
+_Generated 2026-12-03 07:03 UTC · last 24h · 39 stories from 10/14 sources._
 
 Every item below is summarized from the source's own feed and links to the original, official article for the full story.
 
 ## 🇧🇪 Belgium
 
-### [Docker Sandboxes bug could leak AI API keys via malicious updates](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)
-*BleepingComputer · 2026-12-01 21:59 UTC* · 🇧🇪 _gent_
+### [Autonomous AI attack targeted Perplexity to steal cloud credentials](https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/)
+*BleepingComputer · 2026-12-02 21:06 UTC* · 🇧🇪 _gent_
 
-A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]
+Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/>
-
----
-
-### [ArtexPot Looks to Turn Tables on AI Pen Testing Tool](https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool)
-*Dark Reading · 2026-12-01 21:09 UTC* · 🇧🇪 _gent_
-
-Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.
-
-🔗 Read the full article: <https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/>
 
 ---
 
-### [A Three-Point Plan for AI Regulation](https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html)
-*Schneier on Security · 2026-12-01 12:02 UTC* · 🇧🇪 _gent, mons_
+### [Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP](https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp)
+*Dark Reading · 2026-12-02 20:53 UTC* · 🇧🇪 _gent_
 
-This essay was written with Nathan E. Sanders, and originally appeared in The Guardian .
+AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.
 
-🔗 Read the full article: <https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html>
-
----
-
-### [CISA responding to ‘numerous’ AI attacks on federal, state agencies](https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs)
-*The Record by Recorded Future · 2026-12-01 16:59 UTC* · 🇧🇪 _gent_
-
-The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.
-
-🔗 Read the full article: <https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs>
+🔗 Read the full article: <https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp>
 
 ---
 
-### [Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
-*The Hacker News · 2026-12-01 15:40 UTC* · 🇧🇪 _gent_
+### [AI Agents Are Turning the Open Web Into a Checkpoint Web](https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/)
+*BleepingComputer · 2026-12-02 17:18 UTC* · 🇧🇪 _gent_
 
-A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or…
+AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the "checkpoint web" and why AI agents need distinct identities, permissions, and accountability. [...]
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/>
+
+---
+
+### [Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model](https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/)
+*SecurityWeek · 2026-12-02 14:40 UTC* · 🇧🇪 _gent_
+
+Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/>
+
+---
+
+### [Mint Security Emerges From Stealth With $35 Million in Funding](https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/)
+*SecurityWeek · 2026-12-02 14:24 UTC* · 🇧🇪 _gent_
+
+The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/>
 
 ---
 
 ## 🌍 World
 
-### [Canada Spots AI Threats to Government Networks](https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks)
-*Dark Reading · 2026-12-01 21:33 UTC*
+### [Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)
+*The Hacker News · 2026-12-03 05:44 UTC*
 
-Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.
+A pro-Iranian group has been linked to a "sustained campaign" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as…
 
-🔗 Read the full article: <https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks>
-
----
-
-### [Fake 2FA and AI apps on Microsoft Store hide backdoors](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/)
-*BleepingComputer · 2026-12-01 20:35 UTC*
-
-Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/>
+🔗 Read the full article: <https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html>
 
 ---
 
-### [UK probes suspected AI-powered cyberattack on pensions department](https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/)
-*BleepingComputer · 2026-12-01 19:59 UTC*
+### [Smashing Security podcast #495: How a man woke up from surgery to a text from his knee](https://grahamcluley.com/smashing-security-podcast-495/)
+*Graham Cluley · 2026-12-03 00:15 UTC*
 
-The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]
+You wake up from knee surgery, still woozy on painkillers, and your phone starts buzzing. The messages are from your new knee.
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/>
-
----
-
-### [Russia’s VK sneaks back onto App Store disguised as an app for dog owners](https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app)
-*The Record by Recorded Future · 2026-12-01 19:30 UTC*
-
-VKontakte, often described as Russia’s equivalent of Facebook, returned to the App Store disguised as an app for dog owners. The company called it the “biggest update yet.”
-
-🔗 Read the full article: <https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app>
+🔗 Read the full article: <https://grahamcluley.com/smashing-security-podcast-495/>
 
 ---
 
-### [Italian security firm fined for alleged secret tracking of workers’ geolocations](https://therecord.media/securitalia-italy-security-company-fined-tracking-workers)
-*The Record by Recorded Future · 2026-12-01 19:25 UTC*
+### [Osaic Wealth data breach impacts personal info of 3.3 million people](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
+*BleepingComputer · 2026-12-02 22:32 UTC*
 
-Italy's Privacy Guarantor said security provider Sicuritalia broke worker protection laws by automatically detecting their geographic location every two minutes without proper disclosure.
+Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]
 
-🔗 Read the full article: <https://therecord.media/securitalia-italy-security-company-fined-tracking-workers>
-
----
-
-### [Government systems in Illinois, Alabama taken down after cybersecurity incidents](https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site)
-*The Record by Recorded Future · 2026-12-01 18:39 UTC*
-
-Cook County Illinois' Circuit Court faced a cyberattack and subsequent disruptions on Thanksgiving, and Alabama's state pension system had to take its site offline.
-
-🔗 Read the full article: <https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/>
 
 ---
 
-### [Tech startup founders get FBI warning about emerging crypto theft scam](https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning)
-*The Record by Recorded Future · 2026-12-01 18:09 UTC*
+### [Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats](https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats)
+*Dark Reading · 2026-12-02 21:57 UTC*
 
-Cryptocurrency fraudsters are targeting tech startup founders by learning from public data about them, earning their trust and then finalizing with a meeting in-person, the FBI says.
+Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.
 
-🔗 Read the full article: <https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning>
-
----
-
-### [Canada says AI-driven attack breached its export permit system](https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/)
-*BleepingComputer · 2026-12-01 18:07 UTC*
-
-Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/>
+🔗 Read the full article: <https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats>
 
 ---
 
-### [Anthropic cryptography disclosure draws backlash after RSA panic](https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/)
-*BleepingComputer · 2026-12-01 17:50 UTC*
+### [Flock announces major staff reduction amid ongoing backlash](https://therecord.media/flock-safety-cameras-layoffs)
+*The Record by Recorded Future · 2026-12-02 21:30 UTC*
 
-Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]
+Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/>
-
----
-
-### [WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
-*The Hacker News · 2026-12-01 16:50 UTC*
-
-Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. "A vulnerability in older versions of iOS allows malware to compromise your iPhone simply…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html>
+🔗 Read the full article: <https://therecord.media/flock-safety-cameras-layoffs>
 
 ---
 
-### [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
-*The Hacker News · 2026-12-01 16:31 UTC*
+### [New TZRat Android malware silently livestreams victims’ screens](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/)
+*BleepingComputer · 2026-12-02 20:57 UTC*
 
-AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network…
+A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html>
-
----
-
-### [Google lets users opt out of AI training on Search activity without disabling Search history](https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/)
-*BleepingComputer · 2026-12-01 16:10 UTC*
-
-Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/>
 
 ---
 
-### [Pro-Iran Adversary Builds Attack Platform to Target US Water Systems](https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems)
-*Dark Reading · 2026-12-01 15:42 UTC*
+### [AI pentest tool used to breach ISP’s Linux servers, steal customer data](https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/)
+*BleepingComputer · 2026-12-02 19:30 UTC*
 
-CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.
+Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]
 
-🔗 Read the full article: <https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems>
-
----
-
-### [Why the Service Desk Must Rethink Identity Verification](https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/)
-*BleepingComputer · 2026-12-01 15:01 UTC*
-
-AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/>
 
 ---
 
-### [Japan's largest power company JERA hacked, operations unaffected](https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/)
-*BleepingComputer · 2026-12-01 14:18 UTC*
+### [Foxconn confirms security breach after hackers demand $15 million](https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/)
+*BleepingComputer · 2026-12-02 19:28 UTC*
 
-JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]
+Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/>
-
----
-
-### [easyDNS Data Breach Impacts Customer Information](https://www.securityweek.com/easydns-data-breach-impacts-customer-information/)
-*SecurityWeek · 2026-12-01 13:37 UTC*
-
-The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .
-
-🔗 Read the full article: <https://www.securityweek.com/easydns-data-breach-impacts-customer-information/>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/>
 
 ---
 
-### [Typo3 CMS Vulnerability Exploited in Attacks](https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/)
-*SecurityWeek · 2026-12-01 13:27 UTC*
+### [NSO Group had ‘full access’ to data collected through spyware, Polish PM says](https://therecord.media/spyware-pegasus-poland-israel)
+*The Record by Recorded Future · 2026-12-02 19:15 UTC*
 
-It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .
+Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including Tusk’s wife, daughter and lawyer.
 
-🔗 Read the full article: <https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/>
-
----
-
-### [Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC](https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/)
-*SecurityWeek · 2026-12-01 13:17 UTC*
-
-The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .
-
-🔗 Read the full article: <https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/>
+🔗 Read the full article: <https://therecord.media/spyware-pegasus-poland-israel>
 
 ---
 
-### [CISA orders federal agencies to patch HFS servers by Thursday](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/)
-*BleepingComputer · 2026-12-01 13:08 UTC*
+### [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://therecord.media/accenture-foxconn-ransomware-cyber)
+*The Record by Recorded Future · 2026-12-02 18:30 UTC*
 
-The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]
+The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/>
-
----
-
-### [Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html)
-*The Hacker News · 2026-12-01 12:36 UTC*
-
-Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html>
+🔗 Read the full article: <https://therecord.media/accenture-foxconn-ransomware-cyber>
 
 ---
 
-### [Nextgen Healthcare Mirth Connect](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01)
-*CISA Cybersecurity Advisories · 2026-12-01 12:00 UTC*
+### [Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance](https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance)
+*The Record by Recorded Future · 2026-12-02 17:55 UTC*
 
-View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1…
+In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries "that impact the security of some cryptographic systems currently in use."
 
-🔗 Read the full article: <https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01>
-
----
-
-### [OFFIS DCMTK (DICOM Toolkit)](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02)
-*CISA Cybersecurity Advisories · 2026-12-01 12:00 UTC*
-
-View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS…
-
-🔗 Read the full article: <https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02>
+🔗 Read the full article: <https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance>
 
 ---
 
-### [WAGO OS Linux](https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01)
-*CISA Cybersecurity Advisories · 2026-12-01 12:00 UTC*
+### [pCloud confirms hackers accessed encrypted password vaults](https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/)
+*BleepingComputer · 2026-12-02 16:06 UTC*
 
-View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affected: custom…
+pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]
 
-🔗 Read the full article: <https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01>
-
----
-
-### [Microsoft rolls out Entra ID MFA checks to block automated fraud](https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/)
-*BleepingComputer · 2026-12-01 11:56 UTC*
-
-Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/>
 
 ---
 
-### [3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control](https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html)
-*The Hacker News · 2026-12-01 11:33 UTC*
+### [Russian hackers target Kyiv electric utility website amid widespread power outages](https://therecord.media/russia-kyiv-cyberattack-electricity)
+*The Record by Recorded Future · 2026-12-02 15:45 UTC*
 
-Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses.
+Russian hackers targeted the website of Kyiv’s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine’s energy infrastructure.
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html>
-
----
-
-### [React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation](https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/)
-*SecurityWeek · 2026-12-01 11:22 UTC*
-
-The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .
-
-🔗 Read the full article: <https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/>
+🔗 Read the full article: <https://therecord.media/russia-kyiv-cyberattack-electricity>
 
 ---
 
-### [Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline](https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/)
-*SecurityWeek · 2026-12-01 11:11 UTC*
+### [Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html)
+*The Hacker News · 2026-12-02 15:30 UTC*
 
-The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .
+Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs…
 
-🔗 Read the full article: <https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/>
-
----
-
-### [Critical WordPress WP Rocket Vulnerability Exploited Days After Patching](https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/)
-*SecurityWeek · 2026-12-01 10:59 UTC*
-
-Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .
-
-🔗 Read the full article: <https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/>
+🔗 Read the full article: <https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html>
 
 ---
 
-### [CISA warns of hackers using AI tools to target federal agencies](https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/)
-*BleepingComputer · 2026-12-01 10:47 UTC*
+### [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
+*Krebs on Security · 2026-12-02 15:17 UTC*
 
-The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]
+Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study…
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/>
-
----
-
-### [ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets](https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html)
-*The Hacker News · 2026-12-01 10:23 UTC*
-
-ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html>
+🔗 Read the full article: <https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/>
 
 ---
 
-### [New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners](https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html)
-*The Hacker News · 2026-12-01 09:37 UTC*
+### [HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html)
+*The Hacker News · 2026-12-02 14:57 UTC*
 
-Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware…
+Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below -…
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html>
-
----
-
-### [Hackers Exfiltrate Data From Japanese Power Giant JERA](https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/)
-*SecurityWeek · 2026-12-01 09:01 UTC*
-
-Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek .
-
-🔗 Read the full article: <https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/>
+🔗 Read the full article: <https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html>
 
 ---
 
-### [USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html)
-*The Hacker News · 2026-12-01 07:38 UTC*
+### [Artex Flaw Turns Websites into Platforms for Attacker Commands](https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands)
+*Dark Reading · 2026-12-02 14:46 UTC*
 
-A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed "USB2Shell," is in the Linux kernel, which scans a USB storage device the moment it is plugged in…
+A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html>
-
----
-
-### [Xerox replacing UK printer QR labels after old domain serves porn](https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/)
-*BleepingComputer · 2026-12-01 07:00 UTC*
-
-Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/>
+🔗 Read the full article: <https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands>
 
 ---
 
-### [Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns](https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/)
-*SecurityWeek · 2026-12-01 06:56 UTC*
+### [2026 CISO Salary Report: Company Size Matters More Than AI](https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/)
+*SecurityWeek · 2026-12-02 14:00 UTC*
 
-Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .
+Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek .
 
-🔗 Read the full article: <https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/>
-
----
-
-### [Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack](https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html)
-*The Hacker News · 2026-12-01 06:26 UTC*
-
-A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html>
+🔗 Read the full article: <https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/>
 
 ---
 
-### [Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html)
-*The Hacker News · 2026-12-01 06:20 UTC*
+### [Chrome 158 Update Patches 229 Vulnerabilities](https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/)
+*SecurityWeek · 2026-12-02 13:59 UTC*
 
-Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system.
+Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html>
-
----
-
-### [Google to Let Users Stop AI Training on Their Data Without Losing Search History](https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html)
-*The Hacker News · 2026-12-01 05:27 UTC*
-
-Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. "With this update, you can keep your Search Services History on and opt…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html>
+🔗 Read the full article: <https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/>
 
 ---
 
-### [Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws](https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html)
-*The Hacker News · 2026-12-01 05:10 UTC*
+### [New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
+*The Hacker News · 2026-12-02 13:30 UTC*
 
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K.
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html>
+🔗 Read the full article: <https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html>
 
 ---
 
-### [Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical](https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html)
-*The Hacker News · 2026-12-01 02:29 UTC*
+### [Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million](https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/)
+*SecurityWeek · 2026-12-02 13:11 UTC*
 
-A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers.
+A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html>
+🔗 Read the full article: <https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/>
+
+---
+
+### [WhatsApp blocks logins on iPhones running older iOS versions](https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/)
+*BleepingComputer · 2026-12-02 13:05 UTC*
+
+WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/>
+
+---
+
+### [Location Detection Using Quantum Mechanics](https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html)
+*Schneier on Security · 2026-12-02 12:05 UTC*
+
+Totally impractical, but interesting : Here’s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn’t a phishing scam.
+
+🔗 Read the full article: <https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html>
+
+---
+
+### [Defense Critical Infrastructure Community Coordination Guide](https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide)
+*CISA Cybersecurity Advisories · 2026-12-02 12:00 UTC*
+
+Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. This guide, developed by the U.S.
+
+🔗 Read the full article: <https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide>
+
+---
+
+### [Telegram, WhatsApp Urge Users to Immediately Update Older iPhones](https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/)
+*SecurityWeek · 2026-12-02 11:50 UTC*
+
+Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/>
+
+---
+
+### [Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat](https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/)
+*SecurityWeek · 2026-12-02 11:33 UTC*
+
+Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/>
+
+---
+
+### [HPE warns of hardcoded credentials in Networking COP platform](https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/)
+*BleepingComputer · 2026-12-02 11:31 UTC*
+
+Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/>
+
+---
+
+### [Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI](https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html)
+*The Hacker News · 2026-12-02 11:30 UTC*
+
+Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools.
+
+🔗 Read the full article: <https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html>
+
+---
+
+### [Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance](https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/)
+*SecurityWeek · 2026-12-02 10:55 UTC*
+
+AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/>
+
+---
+
+### [UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round](https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/)
+*SecurityWeek · 2026-12-02 10:47 UTC*
+
+OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/>
+
+---
+
+### [FBI warns of scammers impersonating European venture capitalists](https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/)
+*BleepingComputer · 2026-12-02 10:16 UTC*
+
+The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/>
+
+---
+
+### [New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens](https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html)
+*The Hacker News · 2026-12-02 09:26 UTC*
+
+Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of…
+
+🔗 Read the full article: <https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html>
+
+---
+
+### [Google upgrades Android security and scam protection features](https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/)
+*BleepingComputer · 2026-12-02 08:54 UTC*
+
+Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/>
+
+---
+
+### [Osaic Wealth Data Breach Affects 3.3 Million Individuals](https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/)
+*SecurityWeek · 2026-12-02 08:15 UTC*
+
+The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/>
 
 ---
 
