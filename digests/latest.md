@@ -1,424 +1,532 @@
-# 🛡️ Cybersecurity News Digest — Wednesday, 09 December 2026
+# 🛡️ Cybersecurity News Digest — Thursday, 10 December 2026
 
-_Generated 2026-12-09 20:44 UTC · last 24h · 46 stories from 10/14 sources._
+_Generated 2026-12-10 22:29 UTC · last 24h · 58 stories from 10/14 sources._
 
 Every item below is summarized from the source's own feed and links to the original, official article for the full story.
 
 ## 🇧🇪 Belgium
 
-### [ClickFix attacks install OpenCode AI agent to steal victim’s data](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/)
-*BleepingComputer · 2026-12-09 20:11 UTC* · 🇧🇪 _gent_
+### [Researchers Trick Offensive AI Agents Into Playing Video Games](https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games)
+*Dark Reading · 2026-12-10 21:43 UTC* · 🇧🇪 _gent_
 
-A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]
+The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/>
-
----
-
-### ['Dolos' AI Attack Hides Malicious Instructions Inside Images](https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images)
-*Dark Reading · 2026-12-09 16:58 UTC* · 🇧🇪 _gent_
-
-The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.
-
-🔗 Read the full article: <https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images>
+🔗 Read the full article: <https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games>
 
 ---
 
-### [Linux Bug Enables Sandbox Escape in Claude Cowork](https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork)
-*Dark Reading · 2026-12-09 15:41 UTC* · 🇧🇪 _gent_
+### [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html)
+*The Hacker News · 2026-12-10 17:43 UTC* · 🇧🇪 _mons_
 
-Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.
+Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and…
 
-🔗 Read the full article: <https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork>
+🔗 Read the full article: <https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html>
 
 ---
 
-### [IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers](https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html)
-*The Hacker News · 2026-12-09 07:04 UTC* · 🇧🇪 _mons_
+### [2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control](https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/)
+*SecurityWeek · 2026-12-10 11:00 UTC* · 🇧🇪 _gent_
 
-A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an…
+Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control appeared first on SecurityWeek .
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html>
+🔗 Read the full article: <https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/>
+
+---
+
+### [Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html)
+*The Hacker News · 2026-12-10 10:45 UTC* · 🇧🇪 _gent_
+
+Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. "The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box," the…
+
+🔗 Read the full article: <https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html>
+
+---
+
+### [Xage Security Raises $65 Million to Expand Zero Trust Platform](https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/)
+*SecurityWeek · 2026-12-10 10:00 UTC* · 🇧🇪 _gent_
+
+The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/>
+
+---
+
+### [Testing ubiquitous binary formats, Part 1: zlib(s)](https://projectzero.google/2026/12/ubiquitous-binary-zlib.html)
+*Google Project Zero · 2026-12-10 08:00 UTC* · 🇧🇪 _gent_
+
+Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases.
+
+🔗 Read the full article: <https://projectzero.google/2026/12/ubiquitous-binary-zlib.html>
 
 ---
 
 ## 🌍 World
 
-### [Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record](https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record)
-*The Record by Recorded Future · 2026-12-09 19:51 UTC*
+### [Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping](https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand)
+*The Record by Recorded Future · 2026-12-10 22:01 UTC*
 
-A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.
+Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain.
 
-🔗 Read the full article: <https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record>
-
----
-
-### [International Bank of Commerce says hackers stole customer data before extortion threat](https://therecord.media/texas-bank-cyberattack-ransomware)
-*The Record by Recorded Future · 2026-12-09 17:30 UTC*
-
-The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.
-
-🔗 Read the full article: <https://therecord.media/texas-bank-cyberattack-ransomware>
+🔗 Read the full article: <https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand>
 
 ---
 
-### [Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html)
-*The Hacker News · 2026-12-09 17:28 UTC*
+### [New TurnTag ICS malware changed settings in attacks on water utilities](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/)
+*BleepingComputer · 2026-12-10 21:38 UTC*
 
-Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned…
+A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html>
-
----
-
-### [Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)
-*BleepingComputer · 2026-12-09 15:52 UTC*
-
-A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/>
 
 ---
 
-### [What Social Engineering Attacks in 2026 Taught Us About Identity Security](https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/)
-*BleepingComputer · 2026-12-09 15:01 UTC*
+### [Who Knew DNA Could Secure Data Storage?](https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage)
+*Dark Reading · 2026-12-10 20:38 UTC*
 
-Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]
+New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/>
-
----
-
-### [26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html)
-*The Hacker News · 2026-12-09 14:54 UTC*
-
-A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html>
+🔗 Read the full article: <https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage>
 
 ---
 
-### [New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html)
-*The Hacker News · 2026-12-09 14:27 UTC*
+### [Microsoft releases emergency patch for new IIS zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/)
+*BleepingComputer · 2026-12-10 20:18 UTC*
 
-Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed…
+Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html>
-
----
-
-### [Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light](https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/)
-*SecurityWeek · 2026-12-09 14:23 UTC*
-
-A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .
-
-🔗 Read the full article: <https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/>
 
 ---
 
-### [Australia Post Data Breach Impacts 5.3 Million People](https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/)
-*SecurityWeek · 2026-12-09 13:59 UTC*
+### [ShinyHunters FBI breach exposed sensitive data of at least 100,000 people](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/)
+*BleepingComputer · 2026-12-10 19:39 UTC*
 
-The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .
+The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]
 
-🔗 Read the full article: <https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/>
-
----
-
-### [Japanese opposition party discloses data breach affecting hundreds of members](https://therecord.media/japan-cyberattack-political-party)
-*The Record by Recorded Future · 2026-12-09 13:45 UTC*
-
-Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.
-
-🔗 Read the full article: <https://therecord.media/japan-cyberattack-political-party>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/>
 
 ---
 
-### [ICS Patch Tuesday: Siemens, Schneider Close Out the Year](https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/)
-*SecurityWeek · 2026-12-09 13:39 UTC*
+### [Sharing Isn't Caring: Break One System, Chill a Whole Industry](https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk)
+*Dark Reading · 2026-12-10 19:38 UTC*
 
-Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek .
+Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.
 
-🔗 Read the full article: <https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/>
-
----
-
-### [Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find](https://therecord.media/china-anthropic-mythos-kimi)
-*The Record by Recorded Future · 2026-12-09 13:00 UTC*
-
-A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.
-
-🔗 Read the full article: <https://therecord.media/china-anthropic-mythos-kimi>
+🔗 Read the full article: <https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk>
 
 ---
 
-### [Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident](https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/)
-*SecurityWeek · 2026-12-09 12:41 UTC*
+### [Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election](https://therecord.media/national-cyber-director-trump)
+*The Record by Recorded Future · 2026-12-10 18:45 UTC*
 
-The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek .
+President Donald Trump’s nominee to be the next White House cyber czar offered vague plans on how to address the rise of AI-enabled hacks and restore the hollowed-out federal cyber workforce.
 
-🔗 Read the full article: <https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/>
-
----
-
-### [Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root](https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html)
-*The Hacker News · 2026-12-09 12:40 UTC*
-
-Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html>
+🔗 Read the full article: <https://therecord.media/national-cyber-director-trump>
 
 ---
 
-### [AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity](https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html)
-*Schneier on Security · 2026-12-09 12:03 UTC*
+### [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html)
+*The Hacker News · 2026-12-10 18:44 UTC*
 
-This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI.
+A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.
 
-🔗 Read the full article: <https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html>
-
----
-
-### [Microsoft resolves SQL Server issues caused by Windows updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/)
-*BleepingComputer · 2026-12-09 11:56 UTC*
-
-Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/>
+🔗 Read the full article: <https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html>
 
 ---
 
-### [Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure](https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/)
-*SecurityWeek · 2026-12-09 11:41 UTC*
+### [Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html)
+*The Hacker News · 2026-12-10 18:18 UTC*
 
-Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek .
+Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.
 
-🔗 Read the full article: <https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/>
-
----
-
-### [Chrome, Firefox Updates Patch 387 Vulnerabilities](https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/)
-*SecurityWeek · 2026-12-09 11:30 UTC*
-
-The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild.
-
-🔗 Read the full article: <https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/>
+🔗 Read the full article: <https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html>
 
 ---
 
-### [The Top 5 Predictions for AI Penetration Testing in 2027](https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html)
-*The Hacker News · 2026-12-09 11:30 UTC*
+### [ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html)
+*The Hacker News · 2026-12-10 18:07 UTC*
 
-For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true.
+How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories.
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html>
-
----
-
-### [Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)
-*The Hacker News · 2026-12-09 11:26 UTC*
-
-A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html>
+🔗 Read the full article: <https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html>
 
 ---
 
-### [Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts](https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html)
-*The Hacker News · 2026-12-09 11:07 UTC*
+### [Threat hunting with Wazuh: Finding threats that evade detection](https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/)
+*BleepingComputer · 2026-12-10 17:28 UTC*
 
-Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. "The attackers did not modify plugin source code on…
+Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html>
-
----
-
-### [Emperador ransomware uses new SystemKiller tool to disable security](https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/)
-*BleepingComputer · 2026-12-09 11:00 UTC*
-
-A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/>
 
 ---
 
-### [Cyberattacks Hit Several Munich Re Group Companies](https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/)
-*SecurityWeek · 2026-12-09 10:54 UTC*
+### [Fortinet warns of critical FortiManager flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/)
+*BleepingComputer · 2026-12-10 17:14 UTC*
 
-The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .
+Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]
 
-🔗 Read the full article: <https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/>
-
----
-
-### [Ivanti warns of max-severity ITSM remote code execution flaw](https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/)
-*BleepingComputer · 2026-12-09 10:50 UTC*
-
-​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/>
 
 ---
 
-### [Microsoft fixes boot issues caused by recent Windows updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/)
-*BleepingComputer · 2026-12-09 09:44 UTC*
+### [Raskin demands answers from FBI director over hacks that compromised sensitive data](https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches)
+*The Record by Recorded Future · 2026-12-10 17:09 UTC*
 
-Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]
+In a letter addressed to Patel on Wednesday, Rep. Jamie Raskin of Maryland asked him to appear before the committee by the end of the year.
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/>
-
----
-
-### [Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities](https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/)
-*SecurityWeek · 2026-12-09 09:11 UTC*
-
-Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .
-
-🔗 Read the full article: <https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/>
+🔗 Read the full article: <https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches>
 
 ---
 
-### [NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks](https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/)
-*BleepingComputer · 2026-12-09 09:00 UTC*
+### [Emperador Ransomware Attack Spills From One Company to Another](https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another)
+*Dark Reading · 2026-12-10 16:33 UTC*
 
-A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]
+The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/>
-
----
-
-### [SAP patches max severity flaws in Commerce Cloud, API Gateway](https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/)
-*BleepingComputer · 2026-12-09 08:25 UTC*
-
-SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/>
+🔗 Read the full article: <https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another>
 
 ---
 
-### [Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request](https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html)
-*The Hacker News · 2026-12-09 06:42 UTC*
+### [Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html)
+*The Hacker News · 2026-12-10 16:23 UTC*
 
-A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's…
+Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder.
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html>
-
----
-
-### [Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them](https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html)
-*The Hacker News · 2026-12-09 06:22 UTC*
-
-Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html>
+🔗 Read the full article: <https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html>
 
 ---
 
-### [Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login](https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html)
-*The Hacker News · 2026-12-09 06:22 UTC*
+### [Exploitation of NemesIIS .NET Framework Flaw Surges](https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/)
+*SecurityWeek · 2026-12-10 15:31 UTC*
 
-Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the…
+More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html>
-
----
-
-### [Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography](https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html)
-*The Hacker News · 2026-12-09 04:52 UTC*
-
-Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html>
+🔗 Read the full article: <https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/>
 
 ---
 
-### [South Korea, Singapore, Hong Kong Scramble Following Financial Breaches](https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches)
-*Dark Reading · 2026-12-09 02:00 UTC*
+### [Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV](https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/)
+*SecurityWeek · 2026-12-10 14:28 UTC*
 
-Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.
+The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek .
 
-🔗 Read the full article: <https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches>
-
----
-
-### [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
-*Krebs on Security · 2026-12-09 00:42 UTC*
-
-Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange…
-
-🔗 Read the full article: <https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/>
+🔗 Read the full article: <https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/>
 
 ---
 
-### [UK launches long-delayed National Cyber Action Plan](https://therecord.media/uk-national-cyber-action-plan)
-*The Record by Recorded Future · 2026-12-09 00:00 UTC*
+### [Nestlé confirms data breach after two hacking groups claim responsibility](https://therecord.media/nestle-data-breach-two-groups-claim-hack)
+*The Record by Recorded Future · 2026-12-10 14:21 UTC*
 
-The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to ensure every organization adopts basic security measures.
+Two cybercrime groups claimed data breaches of food and beverage giant Nestlé. The Swiss company confirmed a data breach but did not offer more specifics.
 
-🔗 Read the full article: <https://therecord.media/uk-national-cyber-action-plan>
-
----
-
-### [Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness](https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/)
-*BleepingComputer · 2026-12-08 22:56 UTC*
-
-Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/>
+🔗 Read the full article: <https://therecord.media/nestle-data-breach-two-groups-claim-hack>
 
 ---
 
-### [Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes](https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes)
-*Dark Reading · 2026-12-08 22:35 UTC*
+### [Major Australian grocery chain takes down online platforms following cyber incident](https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms)
+*The Record by Recorded Future · 2026-12-10 14:10 UTC*
 
-December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed "NemesIIS."
+The company’s CEO said at a press conference that there is no timeframe for when systems will be restored.
 
-🔗 Read the full article: <https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes>
-
----
-
-### [AI-assisted hackers stole auth secrets in Apereo CAS attacks](https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/)
-*BleepingComputer · 2026-12-08 22:26 UTC*
-
-A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/>
+🔗 Read the full article: <https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms>
 
 ---
 
-### [AGCO cyberattack disrupts manufacturing, delays customer orders](https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/)
-*BleepingComputer · 2026-12-08 21:55 UTC*
+### [Nestlé confirms cyberattack impacting customer, partner data](https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/)
+*BleepingComputer · 2026-12-10 14:04 UTC*
 
-AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]
+Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/>
-
----
-
-### [Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem](https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem)
-*Dark Reading · 2026-12-08 21:38 UTC*
-
-Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.
-
-🔗 Read the full article: <https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/>
 
 ---
 
-### [Massive GitHub Infostealer Campaign Faked Legitimacy for Months](https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months)
-*Dark Reading · 2026-12-08 21:19 UTC*
+### [Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html)
+*The Hacker News · 2026-12-10 14:00 UTC*
 
-A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.
+A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET…
 
-🔗 Read the full article: <https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months>
+🔗 Read the full article: <https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html>
 
 ---
 
-### [ExtendThemes supply chain attack creates rogue WordPress admins](https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/)
-*BleepingComputer · 2026-12-08 20:55 UTC*
+### [Nestle Confirms Hackers Accessed Employee and Consumer Data](https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/)
+*SecurityWeek · 2026-12-10 13:25 UTC*
 
-A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]
+The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek .
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/>
+🔗 Read the full article: <https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/>
+
+---
+
+### [AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says](https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/)
+*SecurityWeek · 2026-12-10 12:29 UTC*
+
+The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/>
+
+---
+
+### [ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix](https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/)
+*BleepingComputer · 2026-12-10 12:15 UTC*
+
+ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/>
+
+---
+
+### [10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs](https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/)
+*SecurityWeek · 2026-12-10 12:14 UTC*
+
+The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/>
+
+---
+
+### [Character.ai Wants to Sell Its Personal Data](https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html)
+*Schneier on Security · 2026-12-10 12:04 UTC*
+
+The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale.
+
+🔗 Read the full article: <https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html>
+
+---
+
+### [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+*CISA Cybersecurity Advisories · 2026-12-10 12:00 UTC*
+
+CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability…
+
+🔗 Read the full article: <https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog>
+
+---
+
+### [Systerel S2OPC](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06)
+*CISA Cybersecurity Advisories · 2026-12-10 12:00 UTC*
+
+View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for Critical Function…
+
+🔗 Read the full article: <https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06>
+
+---
+
+### [Sunhillo Sureline](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05)
+*CISA Cybersecurity Advisories · 2026-12-10 12:00 UTC*
+
+View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline <9.1.5 (CVE-2026-105819, CVE-2026-112350, CVE-2026-112351…
+
+🔗 Read the full article: <https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05>
+
+---
+
+### [Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01)
+*CISA Cybersecurity Advisories · 2026-12-10 12:00 UTC*
+
+View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC.
+
+🔗 Read the full article: <https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01>
+
+---
+
+### [Dynon SkyView HDX EFIS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03)
+*CISA Cybersecurity Advisories · 2026-12-10 12:00 UTC*
+
+View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView HDX SV-HDX1100 <=16.7.2.12073…
+
+🔗 Read the full article: <https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03>
+
+---
+
+### [Sungrow Logger1000A](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04)
+*CISA Cybersecurity Advisories · 2026-12-10 12:00 UTC*
+
+View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVSS Vendor Equipment v3 9.9 Sungrow…
+
+🔗 Read the full article: <https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04>
+
+---
+
+### [CyberPower Systems PowerPanel Business Edition (PPBE)](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02)
+*CISA Cybersecurity Advisories · 2026-12-10 12:00 UTC*
+
+View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equipment v3 9.1…
+
+🔗 Read the full article: <https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02>
+
+---
+
+### [Mindray TE5, TE7, TE7 Max Ultrasound Machines](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01)
+*CISA Cybersecurity Advisories · 2026-12-10 12:00 UTC*
+
+View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max <=5.9.0, >=5.0.0|<=5.9.0…
+
+🔗 Read the full article: <https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01>
+
+---
+
+### [Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching)
+*CISA Cybersecurity Advisories · 2026-12-10 12:00 UTC*
+
+Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially…
+
+🔗 Read the full article: <https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching>
+
+---
+
+### [Fortinet Warns of Exploited FortiManager Vulnerability](https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/)
+*SecurityWeek · 2026-12-10 11:32 UTC*
+
+Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/>
+
+---
+
+### [Glucose Monitor Bugs Could Open Door to Fatal Overdoses](https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses)
+*Dark Reading · 2026-12-10 11:20 UTC*
+
+Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.
+
+🔗 Read the full article: <https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses>
+
+---
+
+### [The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It](https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html)
+*The Hacker News · 2026-12-10 11:19 UTC*
+
+Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators.
+
+🔗 Read the full article: <https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html>
+
+---
+
+### [Smashing Security podcast #496: Did a router maker just burgle its own customers?](https://grahamcluley.com/smashing-security-podcast-496/)
+*Graham Cluley · 2026-12-10 11:01 UTC*
+
+Your house is burgled, so you call a locksmith. They fix the lock, and everything seems fine.
+
+🔗 Read the full article: <https://grahamcluley.com/smashing-security-podcast-496/>
+
+---
+
+### [Microsoft fixes printing issues triggered by security updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/)
+*BleepingComputer · 2026-12-10 10:52 UTC*
+
+Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/>
+
+---
+
+### [F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities](https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/)
+*SecurityWeek · 2026-12-10 10:47 UTC*
+
+The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/>
+
+---
+
+### [Cisco warns of new Secure Email Gateway zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/)
+*BleepingComputer · 2026-12-10 09:44 UTC*
+
+Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/>
+
+---
+
+### [Microsoft confirms Bluetooth issues after December Windows updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/)
+*BleepingComputer · 2026-12-10 08:40 UTC*
+
+Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/>
+
+---
+
+### [Texas, Maryland confirm cyber incidents as unemployment sites go dark](https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/)
+*BleepingComputer · 2026-12-10 08:01 UTC*
+
+The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S.
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/>
+
+---
+
+### [Cisco Warns of Another Exploited Secure Email Gateway Vulnerability](https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/)
+*SecurityWeek · 2026-12-10 07:40 UTC*
+
+The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/>
+
+---
+
+### [Critical NemesIIS Microsoft flaw now widely exploited in attacks](https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/)
+*BleepingComputer · 2026-12-10 07:35 UTC*
+
+Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/>
+
+---
+
+### [Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups](https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html)
+*The Hacker News · 2026-12-10 07:27 UTC*
+
+A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected.
+
+🔗 Read the full article: <https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html>
+
+---
+
+### [Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html)
+*The Hacker News · 2026-12-10 06:41 UTC*
+
+Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network.
+
+🔗 Read the full article: <https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html>
+
+---
+
+### [F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
+*The Hacker News · 2026-12-10 06:25 UTC*
+
+Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red…
+
+🔗 Read the full article: <https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html>
+
+---
+
+### [Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html)
+*The Hacker News · 2026-12-10 06:20 UTC*
+
+Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco…
+
+🔗 Read the full article: <https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html>
+
+---
+
+### [HashiCorp confirms Terraform cloud breach, suspends services](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/)
+*BleepingComputer · 2026-12-09 23:05 UTC*
+
+IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/>
+
+---
+
+### [Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation](https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation)
+*Dark Reading · 2026-12-09 22:52 UTC*
+
+CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.
+
+🔗 Read the full article: <https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation>
 
 ---
 
