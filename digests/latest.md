@@ -1,316 +1,323 @@
-# 🛡️ Cybersecurity News Digest — Wednesday, 23 December 2026
+# 🛡️ Cybersecurity News Digest — Thursday, 24 December 2026
 
-_Generated 2026-12-23 13:38 UTC · last 24h · 34 stories from 10/14 sources._
+_Generated 2026-12-24 13:43 UTC · last 24h · 35 stories from 10/14 sources._
 
 Every item below is summarized from the source's own feed and links to the original, official article for the full story.
 
 ## 🇧🇪 Belgium
 
-### [Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
-*The Hacker News · 2026-12-23 11:41 UTC* · 🇧🇪 _gent_
+### [CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)
+*SecurityWeek · 2026-12-24 12:34 UTC* · 🇧🇪 _gent_
 
-A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times ("khaleejtimes[.]com"), one of the Gulf's largest English-language newspapers and digital news outlets.
+The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html>
-
----
-
-### [CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day](https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/)
-*SecurityWeek · 2026-12-23 09:22 UTC* · 🇧🇪 _gent_
-
-The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .
-
-🔗 Read the full article: <https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/>
+🔗 Read the full article: <https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/>
 
 ---
 
-### [German police investigate teen behind AI-built Prime Market drug platform](https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/)
-*BleepingComputer · 2026-12-22 18:50 UTC* · 🇧🇪 _gent_
+### [New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
+*The Hacker News · 2026-12-23 16:50 UTC* · 🇧🇪 _gent_
 
-German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]
+Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. "Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending…
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/>
+🔗 Read the full article: <https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html>
 
 ---
 
-### [Vercel removes 9,100 malicious AI skills stealing Windows credentials](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/)
-*BleepingComputer · 2026-12-22 16:32 UTC* · 🇧🇪 _gent_
+### [InfraTrust warns of exploited network device flaws, AI-powered attacks](https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/)
+*BleepingComputer · 2026-12-23 15:00 UTC* · 🇧🇪 _gent_
 
-Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]
+Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/>
 
 ---
 
 ## 🌍 World
 
-### [DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
-*The Hacker News · 2026-12-23 12:56 UTC*
+### [[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)
+*Dark Reading · 2027-02-09 16:00 UTC*
 
-A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html>
+🔗 Read the full article: <https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats>
 
 ---
 
-### [548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
-*The Hacker News · 2026-12-23 12:16 UTC*
+### [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
+*BleepingComputer · 2026-12-24 13:02 UTC*
 
-The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network…
+Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html>
-
----
-
-### [Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
-*The Hacker News · 2026-12-23 12:09 UTC*
-
-Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/>
 
 ---
 
-### [Anthropic’s Offer to Fund Biology Research](https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html)
-*Schneier on Security · 2026-12-23 12:01 UTC*
+### [Three Movable Type Vulnerabilities Exploited in Attacks](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)
+*SecurityWeek · 2026-12-24 12:25 UTC*
 
-This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology.
+The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .
 
-🔗 Read the full article: <https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html>
-
----
-
-### [Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk](https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/)
-*SecurityWeek · 2026-12-23 11:49 UTC*
-
-Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .
-
-🔗 Read the full article: <https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/>
+🔗 Read the full article: <https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/>
 
 ---
 
-### [Why Helpdesk Verification Has to Work Both Ways](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html)
-*The Hacker News · 2026-12-23 11:43 UTC*
+### [ScyllaDB Cloud Breach Exposes Customer Data and Source Code](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/)
+*SecurityWeek · 2026-12-24 12:19 UTC*
 
-A Teams message arrives from "IT Service Desk." Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it.
+A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html>
-
----
-
-### [Financial services giant Voya discloses data breach affecting advisors](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
-*BleepingComputer · 2026-12-23 10:40 UTC*
-
-American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/>
+🔗 Read the full article: <https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/>
 
 ---
 
-### [Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)
-*The Hacker News · 2026-12-23 10:00 UTC*
+### [Anthropic’s 222 Cryptography Research Results](https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html)
+*Schneier on Security · 2026-12-24 12:07 UTC*
 
-The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still…
+Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check…
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html>
-
----
-
-### [ServiceNow warns of AI Platform zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/)
-*BleepingComputer · 2026-12-23 09:34 UTC*
-
-ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/>
+🔗 Read the full article: <https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html>
 
 ---
 
-### [Voya Financial Discloses Data Breach Impacting Thousands](https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/)
-*SecurityWeek · 2026-12-23 09:15 UTC*
+### [Microsoft shares mitigations for unpatched Windows SMB flaw](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
+*BleepingComputer · 2026-12-24 10:50 UTC*
 
-Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .
+Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]
 
-🔗 Read the full article: <https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/>
-
----
-
-### [Man pleads guilty to laundering crypto stolen in $190 million heist](https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/)
-*BleepingComputer · 2026-12-23 08:30 UTC*
-
-A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/>
 
 ---
 
-### [WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats](https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html)
-*The Hacker News · 2026-12-23 08:21 UTC*
+### [MongoDB warns of critical flaw enabling admin password resets](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)
+*BleepingComputer · 2026-12-24 09:49 UTC*
 
-WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers.
+MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html>
-
----
-
-### [Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html)
-*The Hacker News · 2026-12-23 08:06 UTC*
-
-Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in.
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/>
 
 ---
 
-### [Critical Trellix Vulnerabilities Linked to Zero-Day Attacks](https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/)
-*SecurityWeek · 2026-12-23 06:47 UTC*
+### [SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington](https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits)
+*The Record by Recorded Future · 2026-12-24 09:30 UTC*
 
-The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .
+SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.
 
-🔗 Read the full article: <https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/>
-
----
-
-### [Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)
-*BleepingComputer · 2026-12-22 22:32 UTC*
-
-Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/>
+🔗 Read the full article: <https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits>
 
 ---
 
-### [Alleged ShinyHunters Members, BreachForums Founders Indicted](https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted)
-*Dark Reading · 2026-12-22 22:27 UTC*
+### [Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)
+*The Hacker News · 2026-12-24 09:24 UTC*
 
-Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.
+Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle…
 
-🔗 Read the full article: <https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted>
-
----
-
-### [Hackers breach Microsoft Cloud Partner environments at Dicker Data](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/)
-*BleepingComputer · 2026-12-22 21:25 UTC*
-
-Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/>
+🔗 Read the full article: <https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html>
 
 ---
 
-### [Zero-Click RCE Chain Opens Devices to Takeover via Google Messages](https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages)
-*Dark Reading · 2026-12-22 19:22 UTC*
+### [Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
+*The Hacker News · 2026-12-24 09:24 UTC*
 
-A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.
+Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that…
 
-🔗 Read the full article: <https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages>
-
----
-
-### [Guitar Center says 4.3 million had payment card info stolen during Black Friday breach](https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach)
-*The Record by Recorded Future · 2026-12-22 18:51 UTC*
-
-The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.
-
-🔗 Read the full article: <https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach>
+🔗 Read the full article: <https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html>
 
 ---
 
-### [FTC sues Roblox, alleging it failed to protect children from predators](https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children)
-*The Record by Recorded Future · 2026-12-22 18:14 UTC*
+### [Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal](https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/)
+*SecurityWeek · 2026-12-24 08:59 UTC*
 
-At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.
+The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .
 
-🔗 Read the full article: <https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children>
-
----
-
-### [Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
-*The Hacker News · 2026-12-22 17:42 UTC*
-
-The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html>
+🔗 Read the full article: <https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/>
 
 ---
 
-### [UK Labour Party confirms member data ‘accessed’ in cyber incident](https://therecord.media/uk-labor-party-data-breach)
-*The Record by Recorded Future · 2026-12-22 17:39 UTC*
+### [Fake Muse apps kicked out of App Store over Facebook hijacking scheme](https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking)
+*Graham Cluley · 2026-12-24 08:58 UTC*
 
-In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.
+Apple has kicked five fake Meta apps out of the iPhone App Store, after a researcher exposed a scheme to hijack Facebook accounts. Read more in my article on the Hot for Security blog.
 
-🔗 Read the full article: <https://therecord.media/uk-labor-party-data-breach>
-
----
-
-### [New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)
-*The Hacker News · 2026-12-22 17:31 UTC*
-
-Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html>
+🔗 Read the full article: <https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking>
 
 ---
 
-### [Hackers Accessed Data of 26.5 Million Yazio Users](https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/)
-*SecurityWeek · 2026-12-22 16:33 UTC*
+### [Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
+*The Hacker News · 2026-12-24 06:32 UTC*
 
-Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .
+Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete…
 
-🔗 Read the full article: <https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/>
-
----
-
-### [UK PM tells ministers to move faster on cyber defense as AI risk accelerates](https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development)
-*The Record by Recorded Future · 2026-12-22 16:20 UTC*
-
-Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.
-
-🔗 Read the full article: <https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development>
+🔗 Read the full article: <https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html>
 
 ---
 
-### [USPS confirms cyberattack after 'The Cabal' claims data theft](https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/)
-*BleepingComputer · 2026-12-22 15:36 UTC*
+### [Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner](https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/)
+*SecurityWeek · 2026-12-24 06:29 UTC*
 
-The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]
+Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/>
-
----
-
-### [USPS says it contained cyberattack after finding suspicious activity on servers](https://therecord.media/usps-contained-cyberattack-after-suspicious-activity)
-*The Record by Recorded Future · 2026-12-22 15:30 UTC*
-
-After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”
-
-🔗 Read the full article: <https://therecord.media/usps-contained-cyberattack-after-suspicious-activity>
+🔗 Read the full article: <https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/>
 
 ---
 
-### [Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)
-*The Hacker News · 2026-12-22 14:53 UTC*
+### [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+*The Hacker News · 2026-12-24 05:48 UTC*
 
-Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to…
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html>
-
----
-
-### [Game Over: Continue?](https://www.securityweek.com/game-over-continue/)
-*SecurityWeek · 2026-12-22 14:30 UTC*
-
-Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.
-
-🔗 Read the full article: <https://www.securityweek.com/game-over-continue/>
+🔗 Read the full article: <https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html>
 
 ---
 
-### [OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/)
-*SecurityWeek · 2026-12-22 13:47 UTC*
+### [MoneyGram agrees to $5 million settlement after 2024 cyberattack](https://therecord.media/moneygram-new-york-state-5-million-settlement)
+*The Record by Recorded Future · 2026-12-23 21:25 UTC*
 
-GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .
+New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.
 
-🔗 Read the full article: <https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/>
+🔗 Read the full article: <https://therecord.media/moneygram-new-york-state-5-million-settlement>
+
+---
+
+### [Casio says Yotpo breach exposed 1.35 million customer records](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/)
+*BleepingComputer · 2026-12-23 20:56 UTC*
+
+Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/>
+
+---
+
+### [Australian agencies pause online services over holidays to thwart hackers](https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/)
+*BleepingComputer · 2026-12-23 20:19 UTC*
+
+Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/>
+
+---
+
+### [Carnegie Mellon, Duke Face AI-Assisted Cyberattacks](https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks)
+*Dark Reading · 2026-12-23 20:00 UTC*
+
+The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.
+
+🔗 Read the full article: <https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks>
+
+---
+
+### [City of Omaha confirms ransomware attack as states declare cyber emergencies](https://therecord.media/omaha-cyberattack-ransomware-nebraska)
+*The Record by Recorded Future · 2026-12-23 20:00 UTC*
+
+The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.
+
+🔗 Read the full article: <https://therecord.media/omaha-cyberattack-ransomware-nebraska>
+
+---
+
+### [Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
+*The Hacker News · 2026-12-23 19:36 UTC*
+
+Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15…
+
+🔗 Read the full article: <https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html>
+
+---
+
+### [Smashing Security podcast #498: Christmas special 2026](https://grahamcluley.com/smashing-security-podcast-498/)
+*Graham Cluley · 2026-12-23 19:15 UTC*
+
+It's the Smashing Security Christmas special, and it's also the show's 10th anniversary! To celebrate, Graham has dropped the cybersecurity news this week and is running a festive quiz instead.
+
+🔗 Read the full article: <https://grahamcluley.com/smashing-security-podcast-498/>
+
+---
+
+### [W3C resets all account passwords after hackers breach its systems](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
+*BleepingComputer · 2026-12-23 18:33 UTC*
+
+The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/>
+
+---
+
+### [DigiCert, Barnes & Noble sites compromised to steal credit cards](https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/)
+*BleepingComputer · 2026-12-23 17:40 UTC*
+
+Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/>
+
+---
+
+### ['SyncPress' Campaign Kicks Off WordPress Attackapalooza](https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza)
+*Dark Reading · 2026-12-23 17:05 UTC*
+
+A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.
+
+🔗 Read the full article: <https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza>
+
+---
+
+### [Fidelity becomes latest UK investment platform to report data breach](https://therecord.media/fidelity-uk-investment-platform-data-breach)
+*The Record by Recorded Future · 2026-12-23 16:30 UTC*
+
+The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.
+
+🔗 Read the full article: <https://therecord.media/fidelity-uk-investment-platform-data-breach>
+
+---
+
+### [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
+*The Hacker News · 2026-12-23 16:09 UTC*
+
+A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users…
+
+🔗 Read the full article: <https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html>
+
+---
+
+### [Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code](https://thehackernews.com/2026/12/grafana-patches-critical-sql.html)
+*The Hacker News · 2026-12-23 15:43 UTC*
+
+Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and "could be used to execute arbitrary code as the Grafana process," the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone…
+
+🔗 Read the full article: <https://thehackernews.com/2026/12/grafana-patches-critical-sql.html>
+
+---
+
+### [Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html)
+*The Hacker News · 2026-12-23 15:29 UTC*
+
+Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to…
+
+🔗 Read the full article: <https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html>
+
+---
+
+### [Suspected scam compound boss extradited to US from Japan](https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us)
+*The Record by Recorded Future · 2026-12-23 15:20 UTC*
+
+Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.
+
+🔗 Read the full article: <https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us>
+
+---
+
+### [Game marketplace itch.io discloses data breach affecting early users](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
+*BleepingComputer · 2026-12-23 13:54 UTC*
+
+Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]
+
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/>
+
+---
+
+### [AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/)
+*SecurityWeek · 2026-12-23 13:49 UTC*
+
+The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .
+
+🔗 Read the full article: <https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/>
 
 ---
 
