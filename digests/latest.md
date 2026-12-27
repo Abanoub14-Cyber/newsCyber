@@ -1,6 +1,6 @@
-# 🛡️ Cybersecurity News Digest — Saturday, 26 December 2026
+# 🛡️ Cybersecurity News Digest — Sunday, 27 December 2026
 
-_Generated 2026-12-26 12:53 UTC · last 24h · 9 stories from 10/14 sources._
+_Generated 2026-12-27 13:04 UTC · last 24h · 4 stories from 10/14 sources._
 
 Every item below is summarized from the source's own feed and links to the original, official article for the full story.
 
@@ -17,75 +17,30 @@ _No Belgium-specific stories in this window._
 
 ---
 
-### [Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
-*The Hacker News · 2026-12-26 08:47 UTC*
+### [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
+*BleepingComputer · 2026-12-26 16:49 UTC*
 
-Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction…
+Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html>
-
----
-
-### [WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
-*The Hacker News · 2026-12-26 06:46 UTC*
-
-Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/>
 
 ---
 
-### [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
-*The Hacker News · 2026-12-25 22:10 UTC*
+### [Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
+*BleepingComputer · 2026-12-26 15:32 UTC*
 
-A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various…
+Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html>
-
----
-
-### [Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html)
-*Schneier on Security · 2026-12-25 22:01 UTC*
-
-Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.
-
-🔗 Read the full article: <https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/>
 
 ---
 
-### [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
-*The Hacker News · 2026-12-25 18:28 UTC*
+### [Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/)
+*BleepingComputer · 2026-12-26 14:31 UTC*
 
-Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. "The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and…
+Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html>
-
----
-
-### [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
-*The Hacker News · 2026-12-25 17:19 UTC*
-
-Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss "a small amount" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html>
-
----
-
-### [Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
-*The Hacker News · 2026-12-25 15:53 UTC*
-
-Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code.
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html>
-
----
-
-### [Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
-*BleepingComputer · 2026-12-25 15:21 UTC*
-
-Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/>
 
 ---
 
