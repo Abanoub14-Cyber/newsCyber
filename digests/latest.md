@@ -1,17 +1,17 @@
-# 🛡️ Cybersecurity News Digest — Thursday, 31 December 2026
+# 🛡️ Cybersecurity News Digest — Friday, 01 January 2027
 
-_Generated 2026-12-31 14:23 UTC · last 24h · 25 stories from 10/14 sources._
+_Generated 2027-01-01 14:52 UTC · last 24h · 14 stories from 10/14 sources._
 
 Every item below is summarized from the source's own feed and links to the original, official article for the full story.
 
 ## 🇧🇪 Belgium
 
-### [AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)
-*The Hacker News · 2026-12-31 01:14 UTC* · 🇧🇪 _gent_
+### [ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
+*The Hacker News · 2027-01-01 11:20 UTC* · 🇧🇪 _gent_
 
-An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites.
+ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The…
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html>
+🔗 Read the full article: <https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html>
 
 ---
 
@@ -24,210 +24,111 @@ An artificial intelligence (AI)-assisted operation has abused the anonymous tick
 
 ---
 
-### [The Good News: Cybersecurity's Bright Spots in 2026](https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026)
-*Dark Reading · 2026-12-31 14:00 UTC*
+### [New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies](https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/)
+*BleepingComputer · 2027-01-01 13:31 UTC*
 
-Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.
+A new iOS 27 exploit kit named "d0wnp0ur" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]
 
-🔗 Read the full article: <https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026>
-
----
-
-### [Spanish soccer federation hit by cyberattack ahead of winter transfer window](https://therecord.media/spain-football-rfef-cyberattack)
-*The Record by Recorded Future · 2026-12-31 13:15 UTC*
-
-Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.
-
-🔗 Read the full article: <https://therecord.media/spain-football-rfef-cyberattack>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/>
 
 ---
 
-### [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
-*The Hacker News · 2026-12-31 11:54 UTC*
+### [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
+*The Hacker News · 2027-01-01 11:30 UTC*
 
-GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. "Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows," Vladimir…
+Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with…
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html>
-
----
-
-### [European banks shut off online services as cyberattacks surge](https://therecord.media/european-banks-shut-online-services-amid-ai-fears)
-*The Record by Recorded Future · 2026-12-31 11:00 UTC*
-
-At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.
-
-🔗 Read the full article: <https://therecord.media/european-banks-shut-online-services-amid-ai-fears>
+🔗 Read the full article: <https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html>
 
 ---
 
-### [In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/)
-*SecurityWeek · 2026-12-31 10:47 UTC*
+### [Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html)
+*The Hacker News · 2027-01-01 10:32 UTC*
 
-Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .
+Anthropic has confirmed that it "unintentionally" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. "We recently discovered that we unintentionally sent chat, project, and artifact titles to…
 
-🔗 Read the full article: <https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/>
-
----
-
-### [Third VMware vCenter Flaw Flagged as Exploited in Two Months](https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/)
-*SecurityWeek · 2026-12-31 10:30 UTC*
-
-CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .
-
-🔗 Read the full article: <https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/>
+🔗 Read the full article: <https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html>
 
 ---
 
-### [Zoho Customer Data Exfiltrated in Social Engineering Attack](https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/)
-*SecurityWeek · 2026-12-31 10:11 UTC*
+### [Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)
+*The Hacker News · 2027-01-01 07:02 UTC*
 
-Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .
+Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. "Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain…
 
-🔗 Read the full article: <https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/>
-
----
-
-### [Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
-*The Hacker News · 2026-12-31 08:51 UTC*
-
-Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html>
+🔗 Read the full article: <https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html>
 
 ---
 
-### [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
-*The Hacker News · 2026-12-31 08:48 UTC*
+### [Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
+*The Hacker News · 2027-01-01 06:54 UTC*
 
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records…
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html>
-
----
-
-### [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
-*The Hacker News · 2026-12-31 08:34 UTC*
-
-Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html>
+🔗 Read the full article: <https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html>
 
 ---
 
-### [US Government Names Crypto Algorithms at Risk From AI Discoveries](https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/)
-*SecurityWeek · 2026-12-31 08:33 UTC*
+### [CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
+*The Hacker News · 2027-01-01 05:47 UTC*
 
-Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.
 
-🔗 Read the full article: <https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/>
-
----
-
-### [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/)
-*BleepingComputer · 2026-12-31 08:15 UTC*
-
-A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/>
+🔗 Read the full article: <https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html>
 
 ---
 
-### [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)
-*The Hacker News · 2026-12-31 02:17 UTC*
+### [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
+*The Hacker News · 2027-01-01 02:03 UTC*
 
-The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027.
+Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one.
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html>
-
----
-
-### [Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)
-*The Hacker News · 2026-12-31 01:18 UTC*
-
-Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to "copy information from the system where we keep our customer records," the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html>
+🔗 Read the full article: <https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html>
 
 ---
 
-### [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/)
-*BleepingComputer · 2026-12-30 22:47 UTC*
+### [Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/)
+*BleepingComputer · 2026-12-31 20:56 UTC*
 
-The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]
+Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/>
-
----
-
-### [Intelligence and security agencies specify four cryptologic algorithms that need attention now](https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades)
-*The Record by Recorded Future · 2026-12-30 22:00 UTC*
-
-The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.
-
-🔗 Read the full article: <https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/>
 
 ---
 
-### [Snap to pay $350 million and make sweeping changes in deal over child safety harms](https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement)
-*The Record by Recorded Future · 2026-12-30 20:52 UTC*
+### [Dutch Court Bans Meta Smart Glasses](https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html)
+*Schneier on Security · 2026-12-31 17:03 UTC*
 
-A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.
+A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.
 
-🔗 Read the full article: <https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement>
-
----
-
-### [Rhode Island cancels New Year court dates after cyberattack](https://therecord.media/rhode-island-cancels-court-dates-after-incident)
-*The Record by Recorded Future · 2026-12-30 19:55 UTC*
-
-The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.
-
-🔗 Read the full article: <https://therecord.media/rhode-island-cancels-court-dates-after-incident>
+🔗 Read the full article: <https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html>
 
 ---
 
-### [CISA Urges Immediate Patching of Seven Exploited Vulnerabilities](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)
-*SecurityWeek · 2026-12-30 17:34 UTC*
+### [Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
+*BleepingComputer · 2026-12-31 16:14 UTC*
 
-The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .
+Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]
 
-🔗 Read the full article: <https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/>
-
----
-
-### [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/)
-*BleepingComputer · 2026-12-30 16:31 UTC*
-
-Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/>
 
 ---
 
-### [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/)
-*BleepingComputer · 2026-12-30 15:26 UTC*
+### [Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
+*BleepingComputer · 2026-12-31 15:49 UTC*
 
-An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]
+Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/>
-
----
-
-### [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
-*The Hacker News · 2026-12-30 15:18 UTC*
-
-A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html>
+🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/>
 
 ---
 
-### [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)
-*The Hacker News · 2026-12-30 15:07 UTC*
+### [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
+*The Hacker News · 2026-12-31 15:17 UTC*
 
-UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path…
+ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal…
 
-🔗 Read the full article: <https://thehackernews.com/2026/12/ubiquiti-patches-critical.html>
+🔗 Read the full article: <https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html>
 
 ---
 
