@@ -1,19 +1,12 @@
-# 🛡️ Cybersecurity News Digest — Friday, 01 January 2027
+# 🛡️ Cybersecurity News Digest — Saturday, 02 January 2027
 
-_Generated 2027-01-01 14:52 UTC · last 24h · 14 stories from 10/14 sources._
+_Generated 2027-01-02 13:33 UTC · last 24h · 6 stories from 10/14 sources._
 
 Every item below is summarized from the source's own feed and links to the original, official article for the full story.
 
 ## 🇧🇪 Belgium
 
-### [ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
-*The Hacker News · 2027-01-01 11:20 UTC* · 🇧🇪 _gent_
-
-ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The…
-
-🔗 Read the full article: <https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html>
-
----
+_No Belgium-specific stories in this window._
 
 ## 🌍 World
 
@@ -24,111 +17,48 @@ ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanne
 
 ---
 
-### [New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies](https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/)
-*BleepingComputer · 2027-01-01 13:31 UTC*
+### [Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down](https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html)
+*The Hacker News · 2027-01-02 12:30 UTC*
 
-A new iOS 27 exploit kit named "d0wnp0ur" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]
+Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and "funds have been drained" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub on their own hardware and has a linked…
 
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/>
-
----
-
-### [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
-*The Hacker News · 2027-01-01 11:30 UTC*
-
-Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with…
-
-🔗 Read the full article: <https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html>
+🔗 Read the full article: <https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html>
 
 ---
 
-### [Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html)
-*The Hacker News · 2027-01-01 10:32 UTC*
+### [Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses](https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html)
+*The Hacker News · 2027-01-02 12:25 UTC*
 
-Anthropic has confirmed that it "unintentionally" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. "We recently discovered that we unintentionally sent chat, project, and artifact titles to…
+Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a stolen credential lands in the customer's…
 
-🔗 Read the full article: <https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html>
-
----
-
-### [Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)
-*The Hacker News · 2027-01-01 07:02 UTC*
-
-Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. "Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain…
-
-🔗 Read the full article: <https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html>
+🔗 Read the full article: <https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html>
 
 ---
 
-### [Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
-*The Hacker News · 2027-01-01 06:54 UTC*
+### [Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software](https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html)
+*The Hacker News · 2027-01-02 12:00 UTC*
 
-Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records…
+AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those users must set a new password before they…
 
-🔗 Read the full article: <https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html>
-
----
-
-### [CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
-*The Hacker News · 2027-01-01 05:47 UTC*
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.
-
-🔗 Read the full article: <https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html>
+🔗 Read the full article: <https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html>
 
 ---
 
-### [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
-*The Hacker News · 2027-01-01 02:03 UTC*
+### [New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html)
+*The Hacker News · 2027-01-02 01:52 UTC*
 
-Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one.
+The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based.
 
-🔗 Read the full article: <https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html>
-
----
-
-### [Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/)
-*BleepingComputer · 2026-12-31 20:56 UTC*
-
-Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/>
+🔗 Read the full article: <https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html>
 
 ---
 
-### [Dutch Court Bans Meta Smart Glasses](https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html)
-*Schneier on Security · 2026-12-31 17:03 UTC*
+### [Friday Squid Blogging: New Information on Prehistoric Squid Ancestors](https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html)
+*Schneier on Security · 2027-01-01 22:02 UTC*
 
-A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.
+Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered.
 
-🔗 Read the full article: <https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html>
-
----
-
-### [Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
-*BleepingComputer · 2026-12-31 16:14 UTC*
-
-Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/>
-
----
-
-### [Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
-*BleepingComputer · 2026-12-31 15:49 UTC*
-
-Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]
-
-🔗 Read the full article: <https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/>
-
----
-
-### [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
-*The Hacker News · 2026-12-31 15:17 UTC*
-
-ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal…
-
-🔗 Read the full article: <https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html>
+🔗 Read the full article: <https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html>
 
 ---
 
